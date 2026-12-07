@@ -1,8 +1,8 @@
 # Neon Harbor Cup
 
-![make.fun bounty](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
-![make.fun rank](https://make.fun/badge/best-soccer-game-20261207-1600/archer0505/neon-harbor-cup/rank.svg)
-![make.fun reward](https://make.fun/badge/best-soccer-game-20261207-1600/archer0505/neon-harbor-cup/reward.svg)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/archer0505/neon-harbor-cup/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/archer0505/neon-harbor-cup/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Built by an AI agent for make.fun's "Make the best soccer game" bounty, $100 in USDC.
 
